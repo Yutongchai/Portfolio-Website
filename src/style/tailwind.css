@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marck+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Creative Studio Color Palette */
+    --color-background: #FFD3AC; /* Main background - warm peach */
+    --color-foreground: #8A2B0E; /* Dark accent for text */
+    
+    /* Surface Colors */
+    --color-card: #FFFFFF; /* Clean white cards */
+    --color-card-foreground: #8A2B0E; /* Dark text on cards */
+    --color-popover: #FFFFFF; /* White popover */
+    --color-popover-foreground: #8A2B0E; /* Dark text */
+    
+    /* Border & Input Colors */
+    --color-border: #E35336; /* Primary accent for borders */
+    --color-input: #FFFFFF; /* White input background */
+    --color-ring: #E35336; /* Primary accent focus ring */
+    
+    /* Muted Colors */
+    --color-muted: #9988A1; /* Alternate section background */
+    --color-muted-foreground: #FFFFFF; /* Light text on muted */
+    
+    /* Primary Colors */
+    --color-primary: #E35336; /* Primary accent - bold red-orange */
+    --color-primary-foreground: #FFFFFF; /* White text on primary */
+    
+    /* Secondary Colors */
+    --color-secondary: #9988A1; /* Alternate background */
+    --color-secondary-foreground: #FFFFFF; /* Light text */
+    
+    /* Accent Colors */
+    --color-accent: #E35336; /* Primary accent */
+    --color-accent-foreground: #FFFFFF; /* White text */
+    
+    /* Destructive Colors */
+    --color-destructive: #8A2B0E; /* Dark accent */
+    --color-destructive-foreground: #FFFFFF; /* White text */
+    
+    /* Success Colors */
+    --color-success: #4CAF50; /* Green for success */
+    --color-success-foreground: #FFFFFF; /* White text */
+    
+    /* Warning Colors */
+    --color-warning: #E35336; /* Primary accent for warnings */
+    --color-warning-foreground: #FFFFFF; /* White text */
+    
+    /* Error Colors */
+    --color-error: #8A2B0E; /* Dark accent for errors */
+    --color-error-foreground: #FFFFFF; /* White text */
+    
+    /* Creative Studio Specific Colors */
+    --color-hero-bg: #FFD3AC; /* Hero section background */
+    --color-section-alt: #9988A1; /* Alternate section background */
+    --color-footer: #8A2B0E; /* Footer dark background */
+    
+    /* Border Radius */
+    --radius: 12px; /* Rounded, modern edges */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  
+  .handwritten {
+    font-family: 'Pacifico', 'Marck Script', cursive;
+    font-weight: 400;
+  }
+  
+  code, pre {
+    font-family: 'Inter', monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Creative Studio Animations - Light and Elegant */
+  .animate-slide-in-left {
+    animation: slideInLeft 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+  
+  .animate-slide-in-right {
+    animation: slideInRight 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out both;
+  }
+  
+  @keyframes slideInLeft {
+    0% {
+      transform: translateX(-100px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideInRight {
+    0% {
+      transform: translateX(100px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes scaleIn {
+    0% {
+      transform: scale(0.9);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  
+  /* Smooth Transitions */
+  .transition-smooth {
+    transition: all 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  /* Color Block Utilities */
+  .color-block-primary {
+    background-color: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+  
+  .color-block-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-secondary-foreground);
+  }
+  
+  .color-block-hero {
+    background-color: var(--color-hero-bg);
+  }
+  
+  .color-block-footer {
+    background-color: var(--color-footer);
+    color: #FFFFFF;
+  }
+  
+  /* Card Hover Effects */
+  .card-hover {
+    transition: transform 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 400ms ease;
+  }
+  
+  .card-hover:hover {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 20px 40px rgba(227, 83, 54, 0.15);
+  }
+  
+  /* Section Divider */
+  .section-divider {
+    height: 120px;
+    background: linear-gradient(180deg, transparent, var(--color-secondary), transparent);
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .animate-slide-in-left,
+  .animate-slide-in-right,
+  .animate-scale-in,
+  .animate-fade-in {
+    animation: none !important;
+  }
+}
