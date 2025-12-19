@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet';
 import Header from '../../components/ui/Header';
 import Icon from '../../components/AppIcon';
-import CyberpunkHero from './components/CyberpunkHero';
+import EnergeticHero from './components/EnergeticHero';
 import ProjectCard from './components/ProjectCard';
 import ProjectModal from './components/ProjectModal';
 import ProjectFilters from './components/ProjectFilters';
@@ -452,7 +452,7 @@ const WorkShowcase = () => {
       <div className="min-h-screen bg-background">
         <Header />
 
-        <CyberpunkHero />
+        <EnergeticHero />
 
         <main className="pt-32 pb-20 px-6 lg:px-12" id="projects-section">
           <div className="max-w-7xl mx-auto">
